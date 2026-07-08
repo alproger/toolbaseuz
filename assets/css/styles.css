@@ -1090,3 +1090,34 @@ button,
 .language-switcher { background: var(--bg-soft); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
 .language-switcher a { padding: 5px 11px; border-radius: 7px; font-weight: 700; transition: all 0.15s; }
 .language-switcher a.active { background: var(--surface); color: var(--primary); box-shadow: 0 1px 3px rgba(16,24,40,0.08); }
+
+/* adsense:styles */
+.ad-slot {
+    margin: 48px auto;
+    max-width: 800px;
+    padding: 0 var(--pad, 16px);
+    min-height: 140px;
+}
+.ad-slot-label {
+    font-size: 11px;
+    color: var(--muted, #6b7280);
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    opacity: 0.75;
+}
+.ad-slot ins.adsbygoogle {
+    background: transparent;
+}
+.ad-slot ins.adsbygoogle[data-ad-status="unfilled"] {
+    display: none !important;
+}
+.ad-slot ins.adsbygoogle[data-ad-status="unfilled"] + script + .ad-slot-label,
+.ad-slot:has(ins[data-ad-status="unfilled"]) {
+    display: none;
+}
+@media (max-width: 640px) {
+    .ad-slot { margin: 32px auto; min-height: 120px; }
+}
+/* /adsense:styles */
